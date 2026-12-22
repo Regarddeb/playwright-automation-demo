@@ -180,6 +180,12 @@ HEADLESS=false SLOW_MO_MS=500 npm run task -- sync-stock   # watch it happen
 LOG_LEVEL=debug npm run task -- sync-stock                 # include API timings
 ```
 
+On Windows PowerShell, set variables first, or put them in `.env`:
+
+```powershell
+$env:HEADLESS="false"; $env:SLOW_MO_MS="500"; npm run task -- sync-stock
+```
+
 For tests, the HTML report (`npm run report`) links each failure to its trace, screenshot and video.
 
 ---

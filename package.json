@@ -11,14 +11,15 @@
     "demo-app": "node demo-app/server.mjs",
     "task": "tsx src/cli.ts",
     "test": "playwright test",
-    "test:headed": "HEADLESS=false playwright test",
-    "test:live": "LIVE=1 playwright test --project=live",
+    "test:headed": "playwright test --headed",
+    "test:live": "cross-env LIVE=1 playwright test --project=live",
     "report": "playwright show-report",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@playwright/test": "1.66.1",
     "@types/node": "^22.10.0",
+    "cross-env": "^7.0.3",
     "dotenv": "^16.4.7",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"
