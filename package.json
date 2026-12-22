@@ -1,0 +1,26 @@
+{
+  "name": "playwright-automation-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small, production-style browser automation system built with Playwright and TypeScript: reusable sessions, page objects, API integration, retries, structured logs and failure artifacts.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo-app": "node demo-app/server.mjs",
+    "task": "tsx src/cli.ts",
+    "test": "playwright test",
+    "test:headed": "HEADLESS=false playwright test",
+    "test:live": "LIVE=1 playwright test --project=live",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
